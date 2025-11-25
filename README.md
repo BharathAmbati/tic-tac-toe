@@ -11,7 +11,7 @@ A modern, responsive, and visually appealing Tic Tac Toe game built with vanilla
     - Win detection (rows, columns, diagonals).
     - Draw detection.
     - Restart functionality.
-- **Zero Dependencies**: Built entirely with native web technologies.
+- **Zero Dependencies**: Built entirely with native app technologies.
 
 ## How to Play
 
